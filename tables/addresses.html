@@ -284,7 +284,7 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td><span id="transactions_count">transactions_count</span></td>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="transactions_count">transactions_count</span></td>
                                     <td>int4</td>
                                     <td>10</td>
                                     <td title='nullable'>√</td>
@@ -304,6 +304,23 @@
                                     <td><span id="token_transfers_count">token_transfers_count</span></td>
                                     <td>int4</td>
                                     <td>10</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="counters_updated_at">counters_updated_at</span></td>
+                                    <td>int8</td>
+                                    <td>19</td>
                                     <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
@@ -366,10 +383,46 @@
                                     <td>fetched_coin_balance</td>
                                 </tr>
                                 <tr>
+                                    <td title='Indexed'>addresses_hash_contract_code_not_null</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span></td>
+                                    <td>hash</td>
+                                </tr>
+                                <tr>
                                     <td title='Indexed'>addresses_inserted_at_index</td>
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span></td>
                                     <td>inserted_at</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>addresses_transactions_count_asc_coin_balance_desc_hash_partial</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>transactions_count + fetched_coin_balance + hash</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>addresses_transactions_count_desc_partial</td>
+                                    <td>Performance</td>
+                                    <td><span title='Descending'>Desc</span></td>
+                                    <td>transactions_count</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>addresses_verified_fetched_coin_balance_DESC_hash_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Descending'>Desc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>fetched_coin_balance + hash</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>addresses_verified_hash_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span></td>
+                                    <td>hash</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>addresses_verified_transactions_count_DESC_hash_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Descending'>Desc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>transactions_count + hash</td>
                                 </tr>
                                 </tbody>
                             </table>
@@ -392,8 +445,11 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/addresses.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="scam_address_badge_mappings.html" target="_top" title="scam_address_badge_mappings" alt="" coords="609,67,1003,184">
+<area shape="rect" id="node2" href="addresses.html" target="_top" title="addresses" alt="" coords="5,5,565,456">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/addresses.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

@@ -196,9 +196,9 @@
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
-                                                <td title="internal_transactions.block_hash references blocks.hash via internal_transactions_block_hash_fkey"><a href='internal_transactions.html'>internal_transactions</a><span class='relatedKey'>.block_hash</span></td>
-                                                <td class="constraint detail">internal_transactions_block_hash_fkey</td>
-                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                                <td title="fhe_operations.block_hash references blocks.hash via fhe_operations_block_hash_fkey"><a href='fhe_operations.html'>fhe_operations</a><span class='relatedKey'>.block_hash</span></td>
+                                                <td class="constraint detail">fhe_operations_block_hash_fkey</td>
+                                                <td class="constraint detail"><span title='Cascade on delete:&#10;Deletion of parent deletes child'>C</span></td>
                                             </tr>
                                             <tr>
                                                 <td title="logs.block_hash references blocks.hash via logs_block_hash_fkey"><a href='logs.html'>logs</a><span class='relatedKey'>.block_hash</span></td>
@@ -579,20 +579,73 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/blocks.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="507,5,731,181">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,549,383,1117">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="427,199,812,375">
+<area shape="rect" id="node4" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="909,20,1139,313">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="427,464,811,992">
+<area shape="rect" id="node6" href="logs.html" target="_top" title="logs" alt="" coords="913,331,1135,741">
+<area shape="rect" id="node7" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="451,1009,788,1185">
+<area shape="rect" id="node8" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="856,759,1192,1140">
+<area shape="rect" id="node9" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="897,1157,1151,1333">
+<area shape="rect" id="node10" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="518,1275,721,1451">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/blocks.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/blocks.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="507,5,731,181">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,449,383,1017">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="427,199,812,375">
+<area shape="rect" id="node4" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="940,360,1169,448">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="517,763,722,851">
+<area shape="rect" id="node6" href="logs.html" target="_top" title="logs" alt="" coords="993,467,1117,555">
+<area shape="rect" id="node7" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="504,464,735,552">
+<area shape="rect" id="node8" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="451,569,788,745">
+<area shape="rect" id="node9" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="856,639,1253,727">
+<area shape="rect" id="node10" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="905,744,1204,832">
+<area shape="rect" id="node11" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="936,849,1173,937">
+<area shape="rect" id="node12" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="928,1016,1181,1104">
+<area shape="rect" id="node13" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="518,904,721,1080">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/blocks.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/blocks.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="761,5,985,181">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="283,517,660,1085">
+<area shape="rect" id="node5" href="massive_blocks.html" target="_top" title="massive_blocks" alt="" coords="5,725,239,843">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="1085,235,1471,411">
+<area shape="rect" id="node4" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="771,484,974,660">
+<area shape="rect" id="node6" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1568,49,1797,343">
+<area shape="rect" id="node7" href="transactions.html" target="_top" title="transactions" alt="" coords="1086,428,1470,956">
+<area shape="rect" id="node8" href="logs.html" target="_top" title="logs" alt="" coords="1571,360,1794,771">
+<area shape="rect" id="node9" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="704,911,1041,1087">
+<area shape="rect" id="node10" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1515,788,1851,1169">
+<area shape="rect" id="node11" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1556,1187,1809,1363">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/blocks.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/blocks.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagramImplied" name="twoDegreesRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="761,5,985,181">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="283,320,660,888">
+<area shape="rect" id="node5" href="massive_blocks.html" target="_top" title="massive_blocks" alt="" coords="5,528,239,645">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="1085,235,1471,323">
+<area shape="rect" id="node4" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="771,359,974,447">
+<area shape="rect" id="node6" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1599,199,1828,287">
+<area shape="rect" id="node7" href="transactions.html" target="_top" title="transactions" alt="" coords="1175,445,1381,533">
+<area shape="rect" id="node8" href="logs.html" target="_top" title="logs" alt="" coords="1651,548,1775,636">
+<area shape="rect" id="node9" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="1163,551,1393,639">
+<area shape="rect" id="node10" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="704,764,1041,940">
+<area shape="rect" id="node11" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="1515,337,1912,425">
+<area shape="rect" id="node12" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="1564,443,1863,531">
+<area shape="rect" id="node13" href="token_instances.html" target="_top" title="token_instances" alt="" coords="1157,340,1399,428">
+<area shape="rect" id="node14" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1595,653,1832,741">
+<area shape="rect" id="node15" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1587,759,1840,847">
+</map>
+                                        <a name='diagram'><img id="twoimpliedDegreeImg" src="../diagrams/tables/blocks.implied2degrees.png" usemap="#twoDegreesRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

@@ -123,16 +123,6 @@
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
-                                                <td title="internal_transactions.index&#39;s name implies that it&#39;s a child of withdrawals.index, but it doesn&#39;t reference that column."><a href='internal_transactions.html'>internal_transactions</a><span class='relatedKey'>.index</span></td>
-                                                <td class="constraint detail">Implied Constraint</td>
-                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
-                                            </tr>
-                                            <tr>
-                                                <td title="internal_transactions.transaction_index&#39;s name implies that it&#39;s a child of withdrawals.index, but it doesn&#39;t reference that column."><a href='internal_transactions.html'>internal_transactions</a><span class='relatedKey'>.transaction_index</span></td>
-                                                <td class="constraint detail">Implied Constraint</td>
-                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
-                                            </tr>
-                                            <tr>
                                                 <td title="token_instances.owner_updated_at_log_index&#39;s name implies that it&#39;s a child of withdrawals.index, but it doesn&#39;t reference that column."><a href='token_instances.html'>token_instances</a><span class='relatedKey'>.owner_updated_at_log_index</span></td>
                                                 <td class="constraint detail">Implied Constraint</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
@@ -152,8 +142,8 @@
                                 </tr>
                                 <tr>
                                     <td><span id="validator_index">validator_index</span></td>
-                                    <td>int4</td>
-                                    <td>10</td>
+                                    <td>int8</td>
+                                    <td>19</td>
                                     <td title=''></td>
                                     <td title=''></td>
                                     <td>null</td>
@@ -329,20 +319,56 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/withdrawals.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="268,5,625,280">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,155,224,477">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/withdrawals.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/withdrawals.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="349,5,573,93">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,256,224,579">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="268,111,653,199">
+<area shape="rect" id="node4" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="709,180,939,268">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="358,288,563,376">
+<area shape="rect" id="node6" href="logs.html" target="_top" title="logs" alt="" coords="762,285,886,373">
+<area shape="rect" id="node7" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="292,393,629,481">
+<area shape="rect" id="node8" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="705,391,943,479">
+<area shape="rect" id="node9" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="697,496,951,584">
+<area shape="rect" id="node10" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="282,571,639,845">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/withdrawals.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/withdrawals.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="669,5,1055,181">
+<area shape="rect" id="node2" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="268,313,625,588">
+<area shape="rect" id="node3" href="blocks.html" target="_top" title="blocks" alt="" coords="5,463,224,785">
+<area shape="rect" id="node4" href="token_instances.html" target="_top" title="token_instances" alt="" coords="694,199,1030,433">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="670,451,1054,979">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/withdrawals.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/withdrawals.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagramImplied" name="twoDegreesRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="539,146,763,234">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="283,576,428,664">
+<area shape="rect" id="node5" href="massive_blocks.html" target="_top" title="massive_blocks" alt="" coords="5,574,239,662">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="873,410,1259,498">
+<area shape="rect" id="node4" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="472,392,829,667">
+<area shape="rect" id="node6" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1387,678,1616,766">
+<area shape="rect" id="node7" href="transactions.html" target="_top" title="transactions" alt="" coords="963,534,1169,622">
+<area shape="rect" id="node8" href="logs.html" target="_top" title="logs" alt="" coords="1439,804,1563,892">
+<area shape="rect" id="node9" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="482,756,819,844">
+<area shape="rect" id="node10" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="1303,463,1700,551">
+<area shape="rect" id="node11" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="1352,568,1651,656">
+<area shape="rect" id="node12" href="token_instances.html" target="_top" title="token_instances" alt="" coords="898,158,1234,392">
+<area shape="rect" id="node13" href="tokens.html" target="_top" title="tokens" alt="" coords="576,251,725,339">
+<area shape="rect" id="node14" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1383,91,1620,179">
+<area shape="rect" id="node15" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1375,250,1628,338">
+</map>
+                                        <a name='diagram'><img id="twoimpliedDegreeImg" src="../diagrams/tables/withdrawals.implied2degrees.png" usemap="#twoDegreesRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

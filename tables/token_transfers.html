@@ -73,7 +73,7 @@
             <div class="content-wrapper">
                 <!-- Content Header (Page header) -->
                 <section class="content-header">
-                    <h1>token_transfers</h1><p><span id="recordNumber">-1</span> rows</p><br />
+                    <h1>token_transfers</h1><p><span id="recordNumber">0</span> rows</p><br />
                 </section>
                 <!-- Main content -->
                 <section class="content">
@@ -399,22 +399,10 @@
                                     <td>block_consensus</td>
                                 </tr>
                                 <tr>
-                                    <td title='Indexed'>token_transfers_block_number_ASC_log_index_ASC_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>block_number + log_index</td>
-                                </tr>
-                                <tr>
                                     <td title='Indexed'>token_transfers_block_number_DESC_log_index_DESC_index</td>
                                     <td>Performance</td>
                                     <td><span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
                                     <td>block_number + log_index</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>token_transfers_block_number_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span></td>
-                                    <td>block_number</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>token_transfers_from_address_hash_block_number_index</td>
@@ -423,22 +411,10 @@
                                     <td>from_address_hash + block_number</td>
                                 </tr>
                                 <tr>
-                                    <td title='Indexed'>token_transfers_from_address_hash_transaction_hash_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>from_address_hash + transaction_hash</td>
-                                </tr>
-                                <tr>
                                     <td title='Indexed'>token_transfers_to_address_hash_block_number_index</td>
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
                                     <td>to_address_hash + block_number</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>token_transfers_to_address_hash_transaction_hash_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>to_address_hash + transaction_hash</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>token_transfers_token_contract_address_hash__block_number_DESC_</td>
@@ -451,12 +427,6 @@
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
                                     <td>token_contract_address_hash + token_ids</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>token_transfers_token_contract_address_hash_transaction_hash_in</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>token_contract_address_hash + transaction_hash</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>token_transfers_token_type_index</td>
@@ -494,20 +464,55 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/token_transfers.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="696,139,1191,619">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,332,224,655">
+<area shape="rect" id="node3" href="transactions.html" target="_top" title="transactions" alt="" coords="268,5,652,533">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/token_transfers.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/token_transfers.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="275,5,499,93">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,288,151,376">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="195,111,580,199">
+<area shape="rect" id="node4" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="757,21,986,109">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="285,288,490,376">
+<area shape="rect" id="node6" href="logs.html" target="_top" title="logs" alt="" coords="809,127,933,215">
+<area shape="rect" id="node7" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="219,393,556,481">
+<area shape="rect" id="node8" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="673,232,1070,320">
+<area shape="rect" id="node9" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="722,337,1021,425">
+<area shape="rect" id="node10" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="624,443,1119,923">
+<area shape="rect" id="node11" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="745,940,998,1028">
+<area shape="rect" id="node12" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="286,571,489,659">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/token_transfers.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/token_transfers.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="696,139,1191,619">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,332,224,655">
+<area shape="rect" id="node3" href="transactions.html" target="_top" title="transactions" alt="" coords="268,5,652,533">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/token_transfers.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/token_transfers.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagramImplied" name="twoDegreesRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="529,43,753,131">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="283,324,428,412">
+<area shape="rect" id="node5" href="massive_blocks.html" target="_top" title="massive_blocks" alt="" coords="5,321,239,409">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="853,184,1239,272">
+<area shape="rect" id="node4" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="539,253,742,341">
+<area shape="rect" id="node6" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1415,5,1645,93">
+<area shape="rect" id="node7" href="transactions.html" target="_top" title="transactions" alt="" coords="943,289,1149,377">
+<area shape="rect" id="node8" href="logs.html" target="_top" title="logs" alt="" coords="1468,321,1592,409">
+<area shape="rect" id="node9" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="472,431,809,519">
+<area shape="rect" id="node10" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="1331,111,1729,199">
+<area shape="rect" id="node11" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="1381,216,1679,304">
+<area shape="rect" id="node12" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1283,427,1777,907">
+<area shape="rect" id="node13" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1403,924,1657,1012">
+</map>
+                                        <a name='diagram'><img id="twoimpliedDegreeImg" src="../diagrams/tables/token_transfers.implied2degrees.png" usemap="#twoDegreesRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

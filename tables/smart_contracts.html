@@ -277,23 +277,6 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td><span id="constructor_arguments">constructor_arguments</span></td>
-                                    <td>text</td>
-                                    <td>2147483647</td>
-                                    <td title='nullable'>√</td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
                                     <td><span id="optimization_runs">optimization_runs</span></td>
                                     <td>int8</td>
                                     <td>19</td>
@@ -346,23 +329,6 @@
                                 </tr>
                                 <tr>
                                     <td><span id="verified_via_sourcify">verified_via_sourcify</span></td>
-                                    <td>bool</td>
-                                    <td>1</td>
-                                    <td title='nullable'>√</td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
-                                    <td><span id="is_vyper_contract">is_vyper_contract</span></td>
                                     <td>bool</td>
                                     <td>1</td>
                                     <td title='nullable'>√</td>
@@ -566,9 +532,26 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td><span id="language">language</span></td>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="language">language</span></td>
                                     <td>int2</td>
                                     <td>5</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="constructor_arguments">constructor_arguments</span></td>
+                                    <td>bytea</td>
+                                    <td>2147483647</td>
                                     <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
@@ -637,6 +620,12 @@
                                     <td>contract_code_md5</td>
                                 </tr>
                                 <tr>
+                                    <td title='Indexed'>smart_contracts_language_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span></td>
+                                    <td>language</td>
+                                </tr>
+                                <tr>
                                     <td title='Indexed'>smart_contracts_trgm_idx</td>
                                     <td>Performance</td>
                                     <td></td>
@@ -663,8 +652,13 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/smart_contracts.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="proxy_smart_contract_verificati_d48f8abe.html" target="_top" title="proxy_smart_contract_verification_statuses" alt="" coords="547,5,1053,152">
+<area shape="rect" id="node2" href="smart_contracts.html" target="_top" title="smart_contracts" alt="" coords="5,20,503,852">
+<area shape="rect" id="node3" href="smart_contract_audit_reports.html" target="_top" title="smart_contract_audit_reports" alt="" coords="615,169,985,404">
+<area shape="rect" id="node4" href="smart_contracts_additional_sources.html" target="_top" title="smart_contracts_additional_sources" alt="" coords="584,421,1016,597">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/smart_contracts.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

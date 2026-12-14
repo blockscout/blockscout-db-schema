@@ -112,7 +112,7 @@
                                     <td><span id="data">data</span></td>
                                     <td>bytea</td>
                                     <td>2147483647</td>
-                                    <td title=''></td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -245,7 +245,7 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="address_hash">address_hash</span></td>
+                                    <td><span id="address_hash">address_hash</span></td>
                                     <td>bytea</td>
                                     <td>2147483647</td>
                                     <td title='nullable'>√</td>
@@ -262,10 +262,10 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="transaction_hash">transaction_hash</span></td>
+                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="transaction_hash">transaction_hash</span></td>
                                     <td>bytea</td>
                                     <td>2147483647</td>
-                                    <td title=''></td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -284,10 +284,10 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="block_hash">block_hash</span></td>
+                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="block_hash">block_hash</span></td>
                                     <td>bytea</td>
                                     <td>2147483647</td>
-                                    <td title=''></td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -306,9 +306,43 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="block_number">block_number</span></td>
+                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="block_number">block_number</span></td>
                                     <td>int4</td>
                                     <td>10</td>
+                                    <td title=''></td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="transaction_index">transaction_index</span></td>
+                                    <td>int4</td>
+                                    <td>10</td>
+                                    <td title=''></td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="address_id">address_id</span></td>
+                                    <td>int8</td>
+                                    <td>19</td>
                                     <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
@@ -318,6 +352,45 @@
                                     </td>
                                     <td>
                                         <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="compressed_data">compressed_data</span></td>
+                                    <td>bytea</td>
+                                    <td>2147483647</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="first_topic_id">first_topic_id</span></td>
+                                    <td>int8</td>
+                                    <td>19</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                            <tr>
+                                                <td title="logs.first_topic_id references log_first_topics.id via logs_first_topic_id_fkey"><a href='log_first_topics.html'>log_first_topics</a><span class='relatedKey'>.id</span></td>
+                                                <td class="constraint detail">logs_first_topic_id_fkey</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
                                         </table>
                                     </td>
                                     <td></td>
@@ -356,31 +429,49 @@
                                     <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey'></i> logs_pkey</td>
                                     <td>Primary key</td>
                                     <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>transaction_hash + block_hash + index</td>
+                                    <td>block_number + transaction_index + index</td>
                                 </tr>
                                 <tr>
-                                    <td title='Indexed'>logs_address_hash_index</td>
+                                    <td title='Indexed'>logs_address_id_block_number_DESC_index_DESC_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
+                                    <td>address_id + block_number + index</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>logs_address_id_first_topic_id_block_number_index_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>address_id + first_topic_id + block_number + index</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>logs_address_id_first_topic_id_second_topic_block_number_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>address_id + first_topic_id + second_topic + block_number + index</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>logs_block_hash_index</td>
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span></td>
-                                    <td>address_hash</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>logs_address_hash_transaction_hash_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>address_hash + transaction_hash</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>logs_block_number_ASC__index_ASC_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>block_number + index</td>
+                                    <td>block_hash</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>logs_block_number_DESC__index_DESC_index</td>
                                     <td>Performance</td>
                                     <td><span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
                                     <td>block_number + index</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>logs_deposits_withdrawals_index_with_updated_pk</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>transaction_index + block_number + index + address_id</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>logs_first_topic_id_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span></td>
+                                    <td>first_topic_id</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>logs_first_topic_index</td>
@@ -393,12 +484,6 @@
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span></td>
                                     <td>fourth_topic</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>logs_index_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span></td>
-                                    <td>index</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>logs_second_topic_index</td>
@@ -442,20 +527,59 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/logs.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="logs.html" target="_top" title="logs" alt="" coords="696,179,1077,717">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,332,224,655">
+<area shape="rect" id="node3" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="345,621,575,768">
+<area shape="rect" id="node4" href="transactions.html" target="_top" title="transactions" alt="" coords="268,5,652,533">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/logs.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/logs.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="275,289,499,377">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,397,151,485">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="195,395,580,483">
+<area shape="rect" id="node4" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="708,111,937,199">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="285,500,490,588">
+<area shape="rect" id="node6" href="logs.html" target="_top" title="logs" alt="" coords="632,427,1013,965">
+<area shape="rect" id="node7" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="272,723,503,869">
+<area shape="rect" id="node8" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="219,887,556,975">
+<area shape="rect" id="node9" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="624,321,1021,409">
+<area shape="rect" id="node10" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="673,216,972,304">
+<area shape="rect" id="node11" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="704,983,941,1071">
+<area shape="rect" id="node12" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="696,5,949,93">
+<area shape="rect" id="node13" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="286,184,489,272">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/logs.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/logs.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="logs.html" target="_top" title="logs" alt="" coords="696,179,1077,717">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,332,224,655">
+<area shape="rect" id="node3" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="345,621,575,768">
+<area shape="rect" id="node4" href="transactions.html" target="_top" title="transactions" alt="" coords="268,5,652,533">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/logs.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/logs.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagramImplied" name="twoDegreesRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="529,327,753,415">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="283,608,428,696">
+<area shape="rect" id="node5" href="massive_blocks.html" target="_top" title="massive_blocks" alt="" coords="5,605,239,693">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="853,468,1239,556">
+<area shape="rect" id="node4" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="539,537,742,625">
+<area shape="rect" id="node6" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1367,5,1596,93">
+<area shape="rect" id="node7" href="transactions.html" target="_top" title="transactions" alt="" coords="943,573,1149,661">
+<area shape="rect" id="node8" href="logs.html" target="_top" title="logs" alt="" coords="1291,321,1672,860">
+<area shape="rect" id="node9" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="931,751,1161,897">
+<area shape="rect" id="node10" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="472,715,809,803">
+<area shape="rect" id="node11" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="1283,111,1680,199">
+<area shape="rect" id="node12" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="1332,216,1631,304">
+<area shape="rect" id="node13" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1363,877,1600,965">
+<area shape="rect" id="node14" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1355,983,1608,1071">
+</map>
+                                        <a name='diagram'><img id="twoimpliedDegreeImg" src="../diagrams/tables/logs.implied2degrees.png" usemap="#twoDegreesRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

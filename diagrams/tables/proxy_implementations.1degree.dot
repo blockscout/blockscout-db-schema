@@ -14,7 +14,7 @@ digraph "oneDegreeRelationshipsDiagram" {
       <TR><TD PORT="conflicting_address_hashes" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="200" HEIGHT="16">conflicting_address_hashes</TD></TR></TABLE></TD><TD PORT="conflicting_address_hashes.type" ALIGN="LEFT">_bytea[2147483647]</TD></TR>
       <TR><TD ALIGN="LEFT" CELLPADDING="0" BGCOLOR="#ffffff" COLSPAN="4" ><TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT" BGCOLOR="#ffffff">&lt; 0</TD><VR/><TD ALIGN="CENTER" BGCOLOR="#ffffff">  </TD><VR/><TD ALIGN="RIGHT" BGCOLOR="#ffffff">0 &gt;</TD></TR></TABLE></TD></TR>
     </TABLE>>
-    URL="../../tables/proxy_implementations.html"
+    URL="proxy_implementations.html"
     target="_top"
     tooltip="proxy_implementations"
   ];

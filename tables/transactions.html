@@ -203,8 +203,8 @@
                                     <td>
                                         <table border='0' cellspacing='0' cellpadding='0'>
                                             <tr>
-                                                <td title="internal_transactions.transaction_hash references transactions.hash via internal_transactions_transaction_hash_fkey"><a href='internal_transactions.html'>internal_transactions</a><span class='relatedKey'>.transaction_hash</span></td>
-                                                <td class="constraint detail">internal_transactions_transaction_hash_fkey</td>
+                                                <td title="fhe_operations.transaction_hash references transactions.hash via fhe_operations_transaction_hash_fkey"><a href='fhe_operations.html'>fhe_operations</a><span class='relatedKey'>.transaction_hash</span></td>
+                                                <td class="constraint detail">fhe_operations_transaction_hash_fkey</td>
                                                 <td class="constraint detail"><span title='Cascade on delete:&#10;Deletion of parent deletes child'>C</span></td>
                                             </tr>
                                             <tr>
@@ -225,11 +225,6 @@
                                             <tr>
                                                 <td title="token_transfers.transaction_hash references transactions.hash via token_transfers_transaction_hash_fkey"><a href='token_transfers.html'>token_transfers</a><span class='relatedKey'>.transaction_hash</span></td>
                                                 <td class="constraint detail">token_transfers_transaction_hash_fkey</td>
-                                                <td class="constraint detail"><span title='Cascade on delete:&#10;Deletion of parent deletes child'>C</span></td>
-                                            </tr>
-                                            <tr>
-                                                <td title="transaction_actions.hash references transactions.hash via transaction_actions_hash_fkey"><a href='transaction_actions.html'>transaction_actions</a><span class='relatedKey'>.hash</span></td>
-                                                <td class="constraint detail">transaction_actions_hash_fkey</td>
                                                 <td class="constraint detail"><span title='Cascade on delete:&#10;Deletion of parent deletes child'>C</span></td>
                                             </tr>
                                             <tr>
@@ -680,6 +675,40 @@
                                     </td>
                                     <td></td>
                                 </tr>
+                                <tr>
+                                    <td><span id="has_token_transfers">has_token_transfers</span></td>
+                                    <td>bool</td>
+                                    <td>1</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="fhe_operations_count">fhe_operations_count</span></td>
+                                    <td>int4</td>
+                                    <td>10</td>
+                                    <td title=''></td>
+                                    <td title=''></td>
+                                    <td>0</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
                                 </tbody>
                             </table>
                         </div>
@@ -759,13 +788,7 @@
                                     <td>block_timestamp</td>
                                 </tr>
                                 <tr>
-                                    <td title='Indexed'>transactions_created_contract_address_hash_with_pending_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>created_contract_address_hash + block_number + index + inserted_at + hash</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>transactions_created_contract_address_hash_with_pending_index_a</td>
+                                    <td title='Indexed'>transactions_created_contract_address_hash_w_pending_index</td>
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span></td>
                                     <td>created_contract_address_hash + block_number + index + inserted_at + hash</td>
@@ -775,12 +798,6 @@
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span></td>
                                     <td>created_contract_code_indexed_at</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>transactions_from_address_hash_with_pending_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>from_address_hash + block_number + index + inserted_at + hash</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>transactions_from_address_hash_with_pending_index_asc</td>
@@ -813,16 +830,16 @@
                                     <td>status</td>
                                 </tr>
                                 <tr>
-                                    <td title='Indexed'>transactions_to_address_hash_with_pending_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>to_address_hash + block_number + index + inserted_at + hash</td>
-                                </tr>
-                                <tr>
                                     <td title='Indexed'>transactions_to_address_hash_with_pending_index_asc</td>
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span></td>
                                     <td>to_address_hash + block_number + index + inserted_at + hash</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>transactions_token_transfer_method_id_ordered_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
+                                    <td>block_number + index</td>
                                 </tr>
                                 <tr>
                                     <td title='Indexed'>transactions_updated_at_index</td>
@@ -859,20 +876,36 @@
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td>error</td>
-                                    <td>((status &#61; 0) OR ((status &lt;&gt; 0) AND (error IS NULL)))</td>
+                                    <td>pending_block_number</td>
+                                    <td>((block_hash IS NOT NULL) OR (block_number IS NULL))</td>
                                 </tr>
                                 <tr>
-                                    <td>collated_index</td>
-                                    <td>((block_hash IS NULL) OR (index IS NOT NULL))</td>
-                                </tr>
-                                <tr>
-                                    <td>pending_gas_used</td>
-                                    <td>((block_hash IS NOT NULL) OR (gas_used IS NULL))</td>
+                                    <td>status</td>
+                                    <td>(((block_hash IS NULL) AND (status IS NULL)) OR (block_hash IS NOT NULL) OR ((status &#61; 0) AND ((error)::text &#61; &#39;dropped/replaced&#39;::text)))</td>
                                 </tr>
                                 <tr>
                                     <td>collated_gas_price</td>
                                     <td>((block_hash IS NULL) OR (gas_price IS NOT NULL))</td>
+                                </tr>
+                                <tr>
+                                    <td>pending_cumalative_gas_used</td>
+                                    <td>((block_hash IS NOT NULL) OR (cumulative_gas_used IS NULL))</td>
+                                </tr>
+                                <tr>
+                                    <td>collated_cumalative_gas_used</td>
+                                    <td>((block_hash IS NULL) OR (cumulative_gas_used IS NOT NULL))</td>
+                                </tr>
+                                <tr>
+                                    <td>error</td>
+                                    <td>((status &#61; 0) OR ((status &lt;&gt; 0) AND (error IS NULL)))</td>
+                                </tr>
+                                <tr>
+                                    <td>pending_index</td>
+                                    <td>((block_hash IS NOT NULL) OR (index IS NULL))</td>
+                                </tr>
+                                <tr>
+                                    <td>pending_gas_used</td>
+                                    <td>((block_hash IS NOT NULL) OR (gas_used IS NULL))</td>
                                 </tr>
                                 <tr>
                                     <td>collated_block_number</td>
@@ -883,24 +916,8 @@
                                     <td>((block_hash IS NULL) OR (gas_used IS NOT NULL))</td>
                                 </tr>
                                 <tr>
-                                    <td>collated_cumalative_gas_used</td>
-                                    <td>((block_hash IS NULL) OR (cumulative_gas_used IS NOT NULL))</td>
-                                </tr>
-                                <tr>
-                                    <td>pending_block_number</td>
-                                    <td>((block_hash IS NOT NULL) OR (block_number IS NULL))</td>
-                                </tr>
-                                <tr>
-                                    <td>pending_cumalative_gas_used</td>
-                                    <td>((block_hash IS NOT NULL) OR (cumulative_gas_used IS NULL))</td>
-                                </tr>
-                                <tr>
-                                    <td>pending_index</td>
-                                    <td>((block_hash IS NOT NULL) OR (index IS NULL))</td>
-                                </tr>
-                                <tr>
-                                    <td>status</td>
-                                    <td>(((block_hash IS NULL) AND (status IS NULL)) OR (block_hash IS NOT NULL) OR ((status &#61; 0) AND ((error)::text &#61; &#39;dropped/replaced&#39;::text)))</td>
+                                    <td>collated_index</td>
+                                    <td>((block_hash IS NULL) OR (index IS NOT NULL))</td>
                                 </tr>
                                 </tbody>
                             </table>
@@ -926,20 +943,69 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/transactions.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="939,5,1168,299">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,1279,224,1601">
+<area shape="rect" id="node3" href="transactions.html" target="_top" title="transactions" alt="" coords="268,293,811,1331">
+<area shape="rect" id="node4" href="logs.html" target="_top" title="logs" alt="" coords="942,703,1165,1113">
+<area shape="rect" id="node5" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="855,316,1252,463">
+<area shape="rect" id="node6" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="904,480,1203,685">
+<area shape="rect" id="node7" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="885,1131,1221,1512">
+<area shape="rect" id="node8" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="927,1529,1180,1705">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/transactions.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/transactions.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="354,5,578,93">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,396,151,484">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="273,111,659,199">
+<area shape="rect" id="node4" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="865,184,1095,272">
+<area shape="rect" id="node5" href="transactions.html" target="_top" title="transactions" alt="" coords="195,499,737,1536">
+<area shape="rect" id="node6" href="logs.html" target="_top" title="logs" alt="" coords="918,291,1042,379">
+<area shape="rect" id="node7" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="351,288,581,376">
+<area shape="rect" id="node8" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="297,393,635,481">
+<area shape="rect" id="node9" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="781,565,1179,712">
+<area shape="rect" id="node10" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="831,729,1129,935">
+<area shape="rect" id="node11" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="861,1123,1099,1211">
+<area shape="rect" id="node12" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="853,1569,1107,1657">
+<area shape="rect" id="node13" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="365,1589,567,1677">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/transactions.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/transactions.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1185,5,1415,299">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,1135,224,1457">
+<area shape="rect" id="node3" href="transactions.html" target="_top" title="transactions" alt="" coords="515,293,1057,1331">
+<area shape="rect" id="node9" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="268,668,471,844">
+<area shape="rect" id="node4" href="logs.html" target="_top" title="logs" alt="" coords="1189,703,1411,1113">
+<area shape="rect" id="node5" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="1101,316,1499,463">
+<area shape="rect" id="node6" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="1151,480,1449,685">
+<area shape="rect" id="node7" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1132,1131,1468,1512">
+<area shape="rect" id="node8" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1173,1529,1427,1705">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/transactions.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/transactions.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagramImplied" name="twoDegreesRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="block_rewards.html" target="_top" title="block_rewards" alt="" coords="529,5,753,93">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="283,835,428,923">
+<area shape="rect" id="node5" href="massive_blocks.html" target="_top" title="massive_blocks" alt="" coords="5,832,239,920">
+<area shape="rect" id="node3" href="block_second_degree_relations.html" target="_top" title="block_second_degree_relations" alt="" coords="932,147,1317,235">
+<area shape="rect" id="node4" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="539,397,742,485">
+<area shape="rect" id="node6" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1524,199,1753,287">
+<area shape="rect" id="node7" href="transactions.html" target="_top" title="transactions" alt="" coords="853,357,1396,1395">
+<area shape="rect" id="node8" href="logs.html" target="_top" title="logs" alt="" coords="1577,1344,1701,1432">
+<area shape="rect" id="node9" href="log_first_topics.html" target="_top" title="log_first_topics" alt="" coords="1009,1412,1240,1500">
+<area shape="rect" id="node10" href="pending_block_operations.html" target="_top" title="pending_block_operations" alt="" coords="472,1625,809,1713">
+<area shape="rect" id="node11" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="1440,425,1837,572">
+<area shape="rect" id="node12" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="1489,589,1788,795">
+<area shape="rect" id="node13" href="token_instances.html" target="_top" title="token_instances" alt="" coords="1004,252,1245,340">
+<area shape="rect" id="node14" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1520,1449,1757,1537">
+<area shape="rect" id="node15" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1512,1555,1765,1643">
+</map>
+                                        <a name='diagram'><img id="twoimpliedDegreeImg" src="../diagrams/tables/transactions.implied2degrees.png" usemap="#twoDegreesRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

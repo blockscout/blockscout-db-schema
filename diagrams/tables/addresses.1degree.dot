@@ -15,11 +15,12 @@ digraph "oneDegreeRelationshipsDiagram" {
       <TR><TD PORT="decompiled" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">decompiled</TD></TR></TABLE></TD><TD PORT="decompiled.type" ALIGN="LEFT">bool[1]</TD></TR>
       <TR><TD PORT="verified" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">verified</TD></TR></TABLE></TD><TD PORT="verified.type" ALIGN="LEFT">bool[1]</TD></TR>
       <TR><TD PORT="gas_used" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">gas_used</TD></TR></TABLE></TD><TD PORT="gas_used.type" ALIGN="LEFT">int8[19]</TD></TR>
-      <TR><TD PORT="transactions_count" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">transactions_count</TD></TR></TABLE></TD><TD PORT="transactions_count.type" ALIGN="LEFT">int4[10]</TD></TR>
+      <TR><TD PORT="transactions_count" COLSPAN="2" BGCOLOR="#ffffff" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">transactions_count</TD></TR></TABLE></TD><TD PORT="transactions_count.type" ALIGN="LEFT">int4[10]</TD></TR>
       <TR><TD PORT="token_transfers_count" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">token_transfers_count</TD></TR></TABLE></TD><TD PORT="token_transfers_count.type" ALIGN="LEFT">int4[10]</TD></TR>
+      <TR><TD PORT="counters_updated_at" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="264" HEIGHT="16">counters_updated_at</TD></TR></TABLE></TD><TD PORT="counters_updated_at.type" ALIGN="LEFT">int8[19]</TD></TR>
       <TR><TD ALIGN="LEFT" CELLPADDING="0" BGCOLOR="#ffffff" COLSPAN="4" ><TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT" BGCOLOR="#ffffff">&lt; 0</TD><VR/><TD ALIGN="CENTER" BGCOLOR="#ffffff">  </TD><VR/><TD ALIGN="RIGHT" BGCOLOR="#ffffff">1 &gt;</TD></TR></TABLE></TD></TR>
     </TABLE>>
-    URL="../../tables/addresses.html"
+    URL="addresses.html"
     target="_top"
     tooltip="addresses"
   ];
@@ -31,7 +32,7 @@ digraph "oneDegreeRelationshipsDiagram" {
       <TR><TD PORT="elipses" COLSPAN="3" ALIGN="LEFT">...</TD></TR>
       <TR><TD ALIGN="LEFT" CELLPADDING="0" BGCOLOR="#ffffff" COLSPAN="3" ><TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT" BGCOLOR="#ffffff">&lt; 1</TD><VR/><TD ALIGN="CENTER" BGCOLOR="#ffffff">  </TD><VR/><TD ALIGN="RIGHT" BGCOLOR="#ffffff">  </TD></TR></TABLE></TD></TR>
     </TABLE>>
-    URL="../../tables/scam_address_badge_mappings.html"
+    URL="scam_address_badge_mappings.html"
     target="_top"
     tooltip="scam_address_badge_mappings"
   ];

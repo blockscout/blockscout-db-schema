@@ -143,23 +143,6 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td><span id="error">error</span></td>
-                                    <td>varchar</td>
-                                    <td>255</td>
-                                    <td title='nullable'>√</td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
                                     <td><span id="gas">gas</span></td>
                                     <td>numeric</td>
                                     <td>100</td>
@@ -194,7 +177,7 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="index">index</span></td>
+                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="index">index</span></td>
                                     <td>int4</td>
                                     <td>10</td>
                                     <td title=''></td>
@@ -206,11 +189,6 @@
                                     </td>
                                     <td>
                                         <table border='0' cellspacing='0' cellpadding='0'>
-                                            <tr>
-                                                <td title="internal_transactions.index&#39;s name implies that it&#39;s a child of withdrawals.index, but it doesn&#39;t reference that column."><a href='withdrawals.html'>withdrawals</a><span class='relatedKey'>.index</span></td>
-                                                <td class="constraint detail">Implied Constraint</td>
-                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
-                                            </tr>
                                         </table>
                                     </td>
                                     <td></td>
@@ -270,7 +248,7 @@
                                     <td><span id="trace_address">trace_address</span></td>
                                     <td>_int4</td>
                                     <td>10</td>
-                                    <td title=''></td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -304,7 +282,7 @@
                                     <td><span id="value">value</span></td>
                                     <td>numeric</td>
                                     <td>100</td>
-                                    <td title=''></td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -352,82 +330,43 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="created_contract_address_hash">created_contract_address_hash</span></td>
-                                    <td>bytea</td>
-                                    <td>2147483647</td>
-                                    <td title='nullable'>√</td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
-                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="from_address_hash">from_address_hash</span></td>
-                                    <td>bytea</td>
-                                    <td>2147483647</td>
-                                    <td title='nullable'>√</td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
-                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="to_address_hash">to_address_hash</span></td>
-                                    <td>bytea</td>
-                                    <td>2147483647</td>
-                                    <td title='nullable'>√</td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
-                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="transaction_hash">transaction_hash</span></td>
-                                    <td>bytea</td>
-                                    <td>2147483647</td>
-                                    <td title=''></td>
-                                    <td title=''></td>
-                                    <td>null</td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                        </table>
-                                    </td>
-                                    <td>
-                                        <table border='0' cellspacing='0' cellpadding='0'>
-                                            <tr>
-                                                <td title="internal_transactions.transaction_hash references transactions.hash via internal_transactions_transaction_hash_fkey"><a href='transactions.html'>transactions</a><span class='relatedKey'>.hash</span></td>
-                                                <td class="constraint detail">internal_transactions_transaction_hash_fkey</td>
-                                                <td class="constraint detail"><span title='Cascade on delete:&#10;Deletion of parent deletes child'>C</span></td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                    <td></td>
-                                </tr>
-                                <tr>
-                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="block_number">block_number</span></td>
+                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="block_number">block_number</span></td>
                                     <td>int4</td>
                                     <td>10</td>
+                                    <td title=''></td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="transaction_index">transaction_index</span></td>
+                                    <td>int4</td>
+                                    <td>10</td>
+                                    <td title=''></td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="call_type_enum">call_type_enum</span></td>
+                                    <td>internal_transactions_call_type</td>
+                                    <td>2147483647</td>
                                     <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
@@ -442,9 +381,9 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="transaction_index">transaction_index</span></td>
-                                    <td>int4</td>
-                                    <td>10</td>
+                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="error_id">error_id</span></td>
+                                    <td>int2</td>
+                                    <td>5</td>
                                     <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
@@ -455,7 +394,7 @@
                                     <td>
                                         <table border='0' cellspacing='0' cellpadding='0'>
                                             <tr>
-                                                <td title="internal_transactions.transaction_index&#39;s name implies that it&#39;s a child of withdrawals.index, but it doesn&#39;t reference that column."><a href='withdrawals.html'>withdrawals</a><span class='relatedKey'>.index</span></td>
+                                                <td title="internal_transactions.error_id&#39;s name implies that it&#39;s a child of transaction_errors.id, but it doesn&#39;t reference that column."><a href='transaction_errors.html'>transaction_errors</a><span class='relatedKey'>.id</span></td>
                                                 <td class="constraint detail">Implied Constraint</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
@@ -464,10 +403,10 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="block_hash">block_hash</span></td>
-                                    <td>bytea</td>
-                                    <td>2147483647</td>
-                                    <td title=''></td>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="from_address_id">from_address_id</span></td>
+                                    <td>int8</td>
+                                    <td>19</td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -476,20 +415,32 @@
                                     </td>
                                     <td>
                                         <table border='0' cellspacing='0' cellpadding='0'>
-                                            <tr>
-                                                <td title="internal_transactions.block_hash references blocks.hash via internal_transactions_block_hash_fkey"><a href='blocks.html'>blocks</a><span class='relatedKey'>.hash</span></td>
-                                                <td class="constraint detail">internal_transactions_block_hash_fkey</td>
-                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
-                                            </tr>
                                         </table>
                                     </td>
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="block_index">block_index</span></td>
-                                    <td>int4</td>
-                                    <td>10</td>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="to_address_id">to_address_id</span></td>
+                                    <td>int8</td>
+                                    <td>19</td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="created_contract_address_id">created_contract_address_id</span></td>
+                                    <td>int8</td>
+                                    <td>19</td>
+                                    <td title='nullable'>√</td>
                                     <td title=''></td>
                                     <td>null</td>
                                     <td>
@@ -535,44 +486,38 @@
                                 <tr>
                                     <td class='primaryKey' title='Primary Key'><i class='icon ion-key iconkey'></i> internal_transactions_pkey</td>
                                     <td>Primary key</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>block_hash + block_index</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
+                                    <td>block_number + transaction_index + index</td>
                                 </tr>
                                 <tr>
-                                    <td title='Indexed'>internal_transactions_created_contract_address_hash_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span></td>
-                                    <td>created_contract_address_hash</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>internal_transactions_created_contract_address_hash_partial_ind</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
-                                    <td>created_contract_address_hash + block_number + transaction_index + index</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>internal_transactions_from_address_hash_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span></td>
-                                    <td>from_address_hash</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>internal_transactions_from_address_hash_partial_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
-                                    <td>from_address_hash + block_number + transaction_index + index</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>internal_transactions_to_address_hash_partial_index</td>
-                                    <td>Performance</td>
-                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
-                                    <td>to_address_hash + block_number + transaction_index + index</td>
-                                </tr>
-                                <tr>
-                                    <td title='Indexed'>internal_transactions_transaction_hash_index_index</td>
+                                    <td title='Indexed'>internal_transactions_block_number_created_contract_address_id_</td>
                                     <td>Performance</td>
                                     <td><span title='Ascending'>Asc</span>/<span title='Ascending'>Asc</span></td>
-                                    <td>transaction_hash + index</td>
+                                    <td>block_number + created_contract_address_id</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>internal_transactions_block_number_DESC_transaction_index_DESC_</td>
+                                    <td>Performance</td>
+                                    <td><span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
+                                    <td>block_number + transaction_index + index</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>internal_transactions_created_contract_address_id_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span></td>
+                                    <td>created_contract_address_id</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>internal_transactions_from_address_id_partial_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
+                                    <td>from_address_id + block_number + transaction_index + index</td>
+                                </tr>
+                                <tr>
+                                    <td title='Indexed'>internal_transactions_to_address_id_partial_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span>/<span title='Descending'>Desc</span></td>
+                                    <td>to_address_id + block_number + transaction_index + index</td>
                                 </tr>
                                 </tbody>
                             </table>
@@ -603,28 +548,28 @@
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td>call_has_input</td>
-                                    <td>(((type)::text &lt;&gt; &#39;call&#39;::text) OR (input IS NOT NULL))</td>
-                                </tr>
-                                <tr>
-                                    <td>call_has_error_or_result</td>
-                                    <td>(((type)::text &lt;&gt; &#39;call&#39;::text) OR ((gas IS NOT NULL) AND (((error IS NULL) AND (gas_used IS NOT NULL) AND (output IS NOT NULL)) OR ((error IS NOT NULL) AND (output IS NULL)))))</td>
+                                    <td>call_has_error_id_or_result</td>
+                                    <td>(((type)::text &lt;&gt; &#39;call&#39;::text) OR ((gas IS NOT NULL) AND (((error_id IS NULL) AND (gas_used IS NOT NULL) AND (output IS NOT NULL)) OR ((error_id IS NOT NULL) AND (output IS NULL)))))</td>
                                 </tr>
                                 <tr>
                                     <td>create_has_init</td>
                                     <td>(((type)::text &lt;&gt; &#39;create&#39;::text) OR (init IS NOT NULL))</td>
                                 </tr>
                                 <tr>
+                                    <td>call_has_input</td>
+                                    <td>(((type)::text &lt;&gt; &#39;call&#39;::text) OR (input IS NOT NULL))</td>
+                                </tr>
+                                <tr>
+                                    <td>call_has_call_type_enum</td>
+                                    <td>(((type)::text &lt;&gt; &#39;call&#39;::text) OR (call_type IS NOT NULL) OR (call_type_enum IS NOT NULL))</td>
+                                </tr>
+                                <tr>
+                                    <td>create_has_error_id_or_result</td>
+                                    <td>(((type)::text &lt;&gt; &#39;create&#39;::text) OR ((gas IS NOT NULL) AND (((error_id IS NULL) AND (created_contract_address_id IS NOT NULL) AND (created_contract_code IS NOT NULL) AND (gas_used IS NOT NULL)) OR ((error_id IS NOT NULL) AND (created_contract_address_id IS NULL) AND (created_contract_code IS NULL) AND (gas_used IS NULL)))))</td>
+                                </tr>
+                                <tr>
                                     <td>selfdestruct_has_from_and_to_address</td>
-                                    <td>(((type)::text &lt;&gt; &#39;selfdestruct&#39;::text) OR ((from_address_hash IS NOT NULL) AND (gas IS NULL) AND (to_address_hash IS NOT NULL)))</td>
-                                </tr>
-                                <tr>
-                                    <td>create_has_error_or_result</td>
-                                    <td>(((type)::text &lt;&gt; &#39;create&#39;::text) OR ((gas IS NOT NULL) AND (((error IS NULL) AND (created_contract_address_hash IS NOT NULL) AND (created_contract_code IS NOT NULL) AND (gas_used IS NOT NULL)) OR ((error IS NOT NULL) AND (created_contract_address_hash IS NULL) AND (created_contract_code IS NULL) AND (gas_used IS NULL)))))</td>
-                                </tr>
-                                <tr>
-                                    <td>call_has_call_type</td>
-                                    <td>(((type)::text &lt;&gt; &#39;call&#39;::text) OR (call_type IS NOT NULL))</td>
+                                    <td>(((type)::text &lt;&gt; &#39;selfdestruct&#39;::text) OR ((from_address_id IS NOT NULL) AND (gas IS NULL) AND (to_address_id IS NOT NULL)))</td>
                                 </tr>
                                 </tbody>
                             </table>
@@ -644,26 +589,21 @@
                                 <h5>Close relationships within degrees of separation</h5>
                                 <ul class="nav nav-tabs pull-left ui-sortable-handle">
                                     <li class="active"><a href="#oneDegreeImg-chart" data-toggle="tab" aria-expanded="true">One</a></li>
-                                    <li class=""><a href="#twodegreesDegreeImg-chart" data-toggle="tab" aria-expanded="true">Two degrees</a></li>
                                     <li class=""><a href="#oneimpliedDegreeImg-chart" data-toggle="tab" aria-expanded="true">One implied</a></li>
-                                    <li class=""><a href="#twoimpliedDegreeImg-chart" data-toggle="tab" aria-expanded="true">Two implied</a></li>
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/internal_transactions.1degree.svg" class="diagram" border="0" align="left"></object></a>
-                                    </div>
-                                    <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/internal_transactions.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="internal_transactions.html" target="_top" title="internal_transactions" alt="" coords="5,5,675,661">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/internal_transactions.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/internal_transactions.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
-                                    </div>
-                                    <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/internal_transactions.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="internal_transactions.html" target="_top" title="internal_transactions" alt="" coords="312,5,981,661">
+<area shape="rect" id="node2" href="transaction_errors.html" target="_top" title="transaction_errors" alt="" coords="5,477,268,624">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/internal_transactions.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

@@ -267,12 +267,25 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/account_watchlists.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="account_watchlist_addresses.html" target="_top" title="account_watchlist_addresses" alt="" coords="752,5,1119,181">
+<area shape="rect" id="node2" href="account_watchlists.html" target="_top" title="account_watchlists" alt="" coords="352,32,708,248">
+<area shape="rect" id="node3" href="account_identities.html" target="_top" title="account_identities" alt="" coords="5,93,308,269">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/account_watchlists.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/account_watchlists.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="account_api_keys.html" target="_top" title="account_api_keys" alt="" coords="707,5,961,93">
+<area shape="rect" id="node2" href="account_identities.html" target="_top" title="account_identities" alt="" coords="309,213,612,389">
+<area shape="rect" id="node4" href="account_api_plans.html" target="_top" title="account_api_plans" alt="" coords="5,245,265,333">
+<area shape="rect" id="node3" href="account_custom_abis.html" target="_top" title="account_custom_abis" alt="" coords="689,111,979,199">
+<area shape="rect" id="node5" href="account_tag_addresses.html" target="_top" title="account_tag_addresses" alt="" coords="679,216,989,304">
+<area shape="rect" id="node6" href="account_tag_transactions.html" target="_top" title="account_tag_transactions" alt="" coords="668,321,1000,409">
+<area shape="rect" id="node7" href="account_watchlist_addresses.html" target="_top" title="account_watchlist_addresses" alt="" coords="1056,400,1423,576">
+<area shape="rect" id="node8" href="account_watchlists.html" target="_top" title="account_watchlists" alt="" coords="656,427,1012,643">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/account_watchlists.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>

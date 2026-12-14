@@ -164,6 +164,23 @@
                                     </td>
                                     <td></td>
                                 </tr>
+                                <tr>
+                                    <td class='indexedColumn' title='Indexed'><i class='fa fa-sitemap fa-rotate-120' style='padding-right: 5px;'></i><span id="priority">priority</span></td>
+                                    <td>int2</td>
+                                    <td>5</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
                                 </tbody>
                             </table>
                         </div>
@@ -200,6 +217,12 @@
                                     <td><span title='Ascending'>Asc</span></td>
                                     <td>transaction_hash</td>
                                 </tr>
+                                <tr>
+                                    <td title='Indexed'>pending_transaction_operations_priority_index</td>
+                                    <td>Performance</td>
+                                    <td><span title='Ascending'>Asc</span></td>
+                                    <td>priority</td>
+                                </tr>
                                 </tbody>
                             </table>
                         </div><!-- /.box-body -->
@@ -224,20 +247,45 @@
                                 </ul>
                                 <div class="tab-content no-padding">
                                     <div class="chart tab-pane active" id="oneDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneDegreeImg" data="../diagrams/tables/pending_transaction_operations.1degree.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagram" name="oneDegreeRelationshipsDiagram">
+<area shape="rect" id="node1" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="433,32,955,219">
+<area shape="rect" id="node2" href="transactions.html" target="_top" title="transactions" alt="" coords="5,5,389,533">
+</map>
+                                        <a name='diagram'><img id="oneDegreeImg" src="../diagrams/tables/pending_transaction_operations.1degree.png" usemap="#oneDegreeRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twodegreesDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twodegreesDegreeImg" data="../diagrams/tables/pending_transaction_operations.2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagram" name="twoDegreesRelationshipsDiagram">
+<area shape="rect" id="node1" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="769,5,998,93">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,375,151,463">
+<area shape="rect" id="node3" href="transactions.html" target="_top" title="transactions" alt="" coords="195,167,579,695">
+<area shape="rect" id="node4" href="logs.html" target="_top" title="logs" alt="" coords="821,111,945,199">
+<area shape="rect" id="node5" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="623,216,1144,403">
+<area shape="rect" id="node6" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="734,420,1033,508">
+<area shape="rect" id="node7" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="765,532,1002,620">
+<area shape="rect" id="node8" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="757,651,1010,739">
+</map>
+                                        <a name='diagram'><img id="twodegreesDegreeImg" src="../diagrams/tables/pending_transaction_operations.2degrees.png" usemap="#twoDegreesRelationshipsDiagram" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="oneimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="oneimpliedDegreeImg" data="../diagrams/tables/pending_transaction_operations.implied1degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="oneDegreeRelationshipsDiagramImplied" name="oneDegreeRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="433,32,955,219">
+<area shape="rect" id="node2" href="transactions.html" target="_top" title="transactions" alt="" coords="5,5,389,533">
+</map>
+                                        <a name='diagram'><img id="oneimpliedDegreeImg" src="../diagrams/tables/pending_transaction_operations.implied1degrees.png" usemap="#oneDegreeRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                     <div class="chart tab-pane " id="twoimpliedDegreeImg-chart" style="position: relative; overflow-x:auto;">
-                                        
-                                        <a name='diagram'><object type="image/svg+xml" id="twoimpliedDegreeImg" data="../diagrams/tables/pending_transaction_operations.implied2degrees.svg" class="diagram" border="0" align="left"></object></a>
+                                        <map id="twoDegreesRelationshipsDiagramImplied" name="twoDegreesRelationshipsDiagramImplied">
+<area shape="rect" id="node1" href="fhe_operations.html" target="_top" title="fhe_operations" alt="" coords="1015,5,1245,93">
+<area shape="rect" id="node2" href="blocks.html" target="_top" title="blocks" alt="" coords="5,265,151,353">
+<area shape="rect" id="node3" href="transactions.html" target="_top" title="transactions" alt="" coords="441,167,825,695">
+<area shape="rect" id="node9" href="withdrawals.html" target="_top" title="withdrawals" alt="" coords="195,247,397,335">
+<area shape="rect" id="node4" href="logs.html" target="_top" title="logs" alt="" coords="1068,111,1192,199">
+<area shape="rect" id="node5" href="pending_transaction_operations.html" target="_top" title="pending_transaction_operations" alt="" coords="869,216,1391,403">
+<area shape="rect" id="node6" href="signed_authorizations.html" target="_top" title="signed_authorizations" alt="" coords="981,420,1279,508">
+<area shape="rect" id="node7" href="token_transfers.html" target="_top" title="token_transfers" alt="" coords="1011,541,1249,629">
+<area shape="rect" id="node8" href="transaction_forks.html" target="_top" title="transaction_forks" alt="" coords="1003,677,1257,765">
+</map>
+                                        <a name='diagram'><img id="twoimpliedDegreeImg" src="../diagrams/tables/pending_transaction_operations.implied2degrees.png" usemap="#twoDegreesRelationshipsDiagramImplied" class="diagram" border="0" align="left"></a>
                                     </div>
                                 </div>
                             </div>
